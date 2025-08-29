@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CLHE7HV299"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CLHE7HV299');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phoenix Computers</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #007BFF;
+      color: white;
+      padding: 10px 10%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header .logo {
+      display: flex;
+      align-items: center;
+    }
+    header .logo img {
+      height: 50px;
+      margin-right: 10px;
+    }
+    header nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    header nav a:hover {
+      color: #FFDD57;
+    }
+    .language-toggle {
+      margin-left: 20px;
+      padding: 5px 10px;
+      background: #FF6F00;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .section {
+      padding: 60px 10%;
+      animation: fadeIn 1s ease-in;
+    }
+    .section h2 {
+      color: #007BFF;
+    }
+    .hero {
+      background: linear-gradient(to right, #007BFF, #FF6F00);
+      color: white;
+      padding: 100px 10%;
+      text-align: center;
+      animation: slideDown 1s ease-out;
+    }
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .course {
+      background: #f1f1f1;
+      padding: 20px;
+      border-left: 5px solid #007BFF;
+      transition: 0.3s;
+      border-radius: 5px;
+    }
+    .course:hover {
+      transform: scale(1.05);
+      border-color: #FF6F00;
+      background: #fff3e0;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    .contact-form button {
+      background: #007BFF;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+    .contact-form button:hover {
+      background: #0056b3;
+    }
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+  <script>
+    function changeLanguage(lang) {
+      const en = document.querySelectorAll('.lang-en');
+      const mr = document.querySelectorAll('.lang-mr');
+      en.forEach(el => el.style.display = lang === 'en' ? 'block' : 'none');
+      mr.forEach(el => el.style.display = lang === 'mr' ? 'block' : 'none');
+    }
+    window.onload = () => changeLanguage('en');
+  </script>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="phoenix-logo.jpg" alt="Phoenix Logo" />
+      <strong>Phoenix Computers</strong>
+    </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+      <button class="language-toggle" onclick="changeLanguage('en')">English</button>
+      <button class="language-toggle" onclick="changeLanguage('mr')">मराठी</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div style="position: absolute; top: 120px; left: 50%; transform: translateX(-50%); background: gold; color: #000; font-weight: bold; padding: 10px 20px; border-radius: 30px; box-shadow: 0 0 10px rgba(0,0,0,0.2); animation: fadeIn 1s ease-in-out infinite alternate;">
+      🎉 Celebrating 25 Years of Excellence in Chimur! 🎉
+    </div>
+    <div class="lang-en">
+      <h1>Welcome to Phoenix Computers</h1>
+      <p>The best computer training institute!</p>
+    </div>
+    <div class="lang-mr">
+      <h1>फिनिक्स कॉम्प्युटर्स मध्ये आपले स्वागत आहे</h1>
+      <p>सर्वोत्कृष्ट संगणक प्रशिक्षण संस्था!</p>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="lang-en">
+      <h2>About Us</h2>
+      <p>Phoenix Computers is proud to celebrate 25 successful years of excellence in computer education in Chimur! We have empowered thousands of students with digital skills and continue to lead the way in IT learning and innovation.</p>
+    </div>
+    <div class="lang-mr">
+      <h2>आमच्याबद्दल</h2>
+      <p>फिनिक्स कॉम्प्युटर्स, चिमूर येथे संगणक शिक्षणात यशस्वी २५ वर्षांचा गौरव साजरा करत आहे! हजारो विद्यार्थ्यांना डिजिटल कौशल्ये आत्मसात करून देण्यात आम्ही अग्रगण्य आहोत आणि आयटी शिक्षणात नावीन्यपूर्णतेने पुढे जात आहोत.</p>
+    </div>
+  </section>
+
+  <section class="section" id="courses">
+    <div class="courses">
+      <a href="phoenix-brochure.pdf" target="_blank" style="grid-column: span 2; background: #007BFF; color: white; padding: 15px; text-align: center; text-decoration: none; border-radius: 8px; font-weight: bold;">📄 Download Brochure (PDF)</a>
+      <div class="course">📘 <a href="https://mscit.mkcl.org/" target="_blank" style="text-decoration:none;color:inherit;">MS-CIT</a></div>
+      <div class="course">📊 <a href="https://klic.mkcl.org/accounting/tally-prime-with-gst" target="_blank" style="text-decoration:none;color:inherit;">Tally with GST</a></div>
+      <div class="course">🎨 <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank" style="text-decoration:none;color:inherit;">DTP (CorelDraw, Photoshop)</a></div>
+      <div class="course">💻 <a href="https://www.learn-c.org/" target="_blank" style="text-decoration:none;color:inherit;">C Programming</a></div>
+      <div class="course">📐 <a href="https://www.learncpp.com/" target="_blank" style="text-decoration:none;color:inherit;">C++ Programming</a></div>
+      <div class="course">🐍 <a href="https://www.python.org/about/gettingstarted/" target="_blank" style="text-decoration:none;color:inherit;">Python Programming</a></div>
+    </div>
+  </section>
+
+<a href="https://forms.gle/faLPNtZHYcjW2wvW7"
+   target="_blank"
+   style="display:inline-block;
+          padding:12px 24px;
+          background:#1a73e8;
+          color:#fff;
+          text-decoration:none;
+          border-radius:8px;
+          font-size:16px;
+          font-family:sans-serif;">
+  Fill Enquiry Form
+</a>
+
+  <section class="section" id="gallery">
+    <div class="lang-en">
+      <h2>Gallery</h2>
+      <p>Take a look at our classroom activities, student achievements, and memorable events over the years.</p>
+    </div>
+    <div class="lang-mr">
+      <h2>गॅलरी</h2>
+      <p>शिक्षणाच्या प्रवासातील खास क्षण, विद्यार्थ्यांचे यश आणि कार्यक्रमांचे फोटो येथे पहा.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+      <img src="gallery1.jpg" alt="Event Photo 1" style="width: 100%; border-radius: 8px;">
+      <img src="gallery2.jpg" alt="Event Photo 2" style="width: 100%; border-radius: 8px;">
+      <img src="gallery3.jpg" alt="Event Photo 3" style="width: 100%; border-radius: 8px;">
+    </div>
+  
+  <section class="section" id="testimonials">
+    <div class="lang-en">
+      <h2>Testimonials</h2>
+      <p>What our students say about us:</p>
+      <blockquote style="background:#f9f9f9; padding:15px; border-left:5px solid #007BFF;">“Phoenix Computers gave me the confidence and skills I needed to start my career in IT.” – Priya S.</blockquote>
+      <blockquote style="background:#f9f9f9; padding:15px; border-left:5px solid #007BFF;">“Excellent faculty and friendly environment. I learned Tally with GST very efficiently.” – Ramesh T.</blockquote>
+    </div>
+    <div class="lang-mr">
+      <h2>विद्यार्थ्यांचे अनुभव</h2>
+      <p>आमच्याबद्दल विद्यार्थ्यांचे अभिप्राय:</p>
+      <blockquote style="background:#f9f9f9; padding:15px; border-left:5px solid #007BFF;">"फिनिक्स कॉम्प्युटर्सने मला आयटी क्षेत्रात करिअर करण्यासाठी आत्मविश्वास दिला." – प्रिया एस.</blockquote>
+      <blockquote style="background:#f9f9f9; padding:15px; border-left:5px solid #007BFF;">"उत्कृष्ट शिक्षक आणि अनुकूल वातावरण. टॅली कोर्स खूप छान शिकवला." – रमेश टी.</blockquote>
+    </div>
+  </section>
+    <div class="lang-en">
+      <h2>Contact Us</h2>
+      <h3>Contact Information</h3>
+      <p><strong>Address:</strong> Nutan Adarsha Colony, Near Bus Stand, Chimur, Maharashtra 442903</p>
+      <p><strong>Phone:</strong> <a href="tel:+919890072255" style="color:inherit;text-decoration:none;">+91-9890072255</a></p>
+      <p><strong>Email:</strong> <a href="mailto:pcechimur@gmail.com" style="color:inherit;text-decoration:none;">pcechimur@gmail.com</a></p>
+      <form class="contact-form" action="https://formspree.io/f/mqkrkdge" method="POST">
+  <input type="text" name="name" placeholder="Full Name" required />
+  <input type="tel" name="phone" placeholder="Mobile Number" required />
+  <input type="text" name="city" placeholder="City" />
+  <input type="text" name="course" placeholder="Course Interested In" />
+  <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+  <button type="submit">Submit</button>
+</form>
+    </div>
+    <div class="lang-mr">
+      <h2>संपर्क करा</h2>
+      <h3>संपर्क माहिती</h3>
+      <p><strong>पत्ता:</strong> नूतन आदर्श कॉलनी, बस स्थानकाजवळ, चिमूर, महाराष्ट्र ४४२९०३</p>
+      <p><strong>फोन:</strong> <a href="tel:+919890072255" style="color:inherit;text-decoration:none;">+९१-९८९००७२२५५</a></p>
+      <p><strong>ईमेल:</strong> <a href="mailto:pcechimur@gmail.com" style="color:inherit;text-decoration:none;">pcechimur@gmail.com</a></p>
+      <form class="contact-form" action="https://formspree.io/f/mqkrkdge" method="POST">
+  <input type="text" name="name" placeholder="Full Name" required />
+  <input type="tel" name="phone" placeholder="Mobile Number" required />
+  <input type="text" name="city" placeholder="City" />
+  <input type="text" name="course" placeholder="Course Interested In" />
+  <textarea name="message" rows="4" placeholder="Your Message"></textarea>
+  <button type="submit">Submit</button>
+</form>
+    </div>
+  </section>
+
+ <footer>
+  <div class="lang-en">&copy; 2025 Phoenix Computers. All rights reserved.</div>
+  <div class="lang-mr">&copy; 2025 Phoenix Computers. सर्व हक्क राखीव.</div>
+
+  <div style="margin-top:10px;">
+    Visitors Count:
+    <img src="https://hitwebcounter.com/counter/counter.php?page=123456&style=0006&nbdigits=5&type=page&initCount=0" 
+         title="Web Counter" Alt="counter" border="0" />
+  </div>
+</footer>
+
+  <a href="https://wa.me/919890072255" class="whatsapp" target="_blank">💬</a>
+</body>
+</html>
